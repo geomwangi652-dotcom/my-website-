@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!--
+  SIMPLE HTML5 NOTEPAD PROJECT
+  You can create this using Windows Notepad
+-->
+<html lang="en">
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the site responsive on phones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title shown on browser tab -->
+    <title>My HTML5 Notepad Project</title>
+
+    <!-- INTERNAL CSS (styling) -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px 15px;
+            background: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>Built using HTML5 + Notepad</p>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <section>
+        <h2>About Me</h2>
+        <p>
+            This is my first HTML5 project. I am learning web development
+            step by step using simple tools.
+        </p>
+
+        <!-- LINK -->
+        <a href="https://www.google.com" target="_blank">Visit Google</a>
+    </section>
+
+    <!-- FORM -->
+    <section>
+        <h2>Contact Me</h2>
+
+        <form>
+            <label>Name:</label><br>
+            <input type="text" placeholder="Enter your name"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" placeholder="Enter your email"><br><br>
+
+            <label>Message:</label><br>
+            <textarea rows="4" placeholder="Type your message"></textarea><br><br>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <!-- JAVASCRIPT -->
+    <section>
+        <h2>JavaScript Example</h2>
+        <button onclick="sayHello()">Click Me</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 My First Website</p>
+    </footer>
+
+    <!-- INTERNAL JAVASCRIPT -->
+    <script>
+        function sayHello() {
+            alert("Hello! You are learning HTML, CSS & JavaScript 🚀");
+        }
+    </script>
+
+</body>
+</html>
